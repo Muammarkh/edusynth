@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  edusynth:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - JWT_SECRET=change-me-please
+    volumes:
+      - ./backend:/app/backend
+      - ./frontend:/app/frontend
